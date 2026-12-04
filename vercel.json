@@ -41,7 +41,7 @@
             "statusCode": 307
         },
         {
-            "source": "/app/uploads/2023/06/2022",
+            "source": "/app/uploads/2023/06/2022/",
             "destination": "/zh/",
             "statusCode": 302
         },
@@ -51,14 +51,29 @@
             "statusCode": 302
         },
         {
-            "source": "/en/about/media-center/page/1",
+            "source": "/en/about/",
+            "destination": "/en/about/business-overview/",
+            "statusCode": 302
+        },
+        {
+            "source": "/en/about/media-center/page/1/",
             "destination": "/en/about/media-center/",
             "statusCode": 301
+        },
+        {
+            "source": "/en/csr/",
+            "destination": "/en/csr/csr%E7%B8%BD%E8%A6%BD/",
+            "statusCode": 302
         },
         {
             "source": "/en/home/",
             "destination": "/en/",
             "statusCode": 301
+        },
+        {
+            "source": "/en/investor-relations/",
+            "destination": "/en/investor-relations/financial-information/",
+            "statusCode": 302
         },
         {
             "source": "/en/investor-relations/corporate-governance/",
@@ -71,12 +86,12 @@
             "statusCode": 302
         },
         {
-            "source": "/en/investor-relations/financial-information/annual-reports/page/1",
+            "source": "/en/investor-relations/financial-information/annual-reports/page/1/",
             "destination": "/en/investor-relations/financial-information/annual-reports/",
             "statusCode": 301
         },
         {
-            "source": "/en/investor-relations/financial-information/financial-reports/page/1",
+            "source": "/en/investor-relations/financial-information/financial-reports/page/1/",
             "destination": "/en/investor-relations/financial-information/financial-reports/",
             "statusCode": 301
         },
@@ -86,12 +101,12 @@
             "statusCode": 302
         },
         {
-            "source": "/en/investor-relations/shareholder/events-presentations/page/1",
+            "source": "/en/investor-relations/shareholder/events-presentations/page/1/",
             "destination": "/en/investor-relations/shareholder/events-presentations/",
             "statusCode": 301
         },
         {
-            "source": "/en/investor-relations/shareholder/shareholders-meeting/page/1",
+            "source": "/en/investor-relations/shareholder/shareholders-meeting/page/1/",
             "destination": "/en/investor-relations/shareholder/shareholders-meeting/",
             "statusCode": 301
         },
@@ -116,7 +131,7 @@
             "statusCode": 302
         },
         {
-            "source": "/zh/about/media-center/page/1",
+            "source": "/zh/about/media-center/page/1/",
             "destination": "/zh/about/media-center/",
             "statusCode": 301
         },
@@ -136,7 +151,7 @@
             "statusCode": 302
         },
         {
-            "source": "/zh/investor-relations/corporate-governance/company-regulations/page/1",
+            "source": "/zh/investor-relations/corporate-governance/company-regulations/page/1/",
             "destination": "/zh/investor-relations/corporate-governance/company-regulations/",
             "statusCode": 301
         },
@@ -146,12 +161,12 @@
             "statusCode": 302
         },
         {
-            "source": "/zh/investor-relations/financial-information/annual-reports/page/1",
+            "source": "/zh/investor-relations/financial-information/annual-reports/page/1/",
             "destination": "/zh/investor-relations/financial-information/annual-reports/",
             "statusCode": 301
         },
         {
-            "source": "/zh/investor-relations/financial-information/financial-reports/page/1",
+            "source": "/zh/investor-relations/financial-information/financial-reports/page/1/",
             "destination": "/zh/investor-relations/financial-information/financial-reports/",
             "statusCode": 301
         },
@@ -161,12 +176,12 @@
             "statusCode": 302
         },
         {
-            "source": "/zh/investor-relations/shareholder/events-presentations/page/1",
+            "source": "/zh/investor-relations/shareholder/events-presentations/page/1/",
             "destination": "/zh/investor-relations/shareholder/events-presentations/",
             "statusCode": 301
         },
         {
-            "source": "/zh/investor-relations/shareholder/shareholders-meeting/page/1",
+            "source": "/zh/investor-relations/shareholder/shareholders-meeting/page/1/",
             "destination": "/zh/investor-relations/shareholder/shareholders-meeting/",
             "statusCode": 301
         }
@@ -1115,6 +1130,22 @@
                 }
             ],
             "destination": "/en/about/media-center/_w2v-q-fbab5d22827a.html"
+        },
+        {
+            "source": "/en/about/media-center/",
+            "has": [
+                {
+                    "type": "query",
+                    "key": "by_company",
+                    "value": "chc"
+                },
+                {
+                    "type": "query",
+                    "key": "by_year",
+                    "value": "2018"
+                }
+            ],
+            "destination": "/en/about/media-center/_w2v-q-a371088f7ef0.html"
         },
         {
             "source": "/en/about/media-center/",
@@ -3015,6 +3046,22 @@
                 {
                     "type": "query",
                     "key": "by_year",
+                    "value": "2020"
+                }
+            ],
+            "destination": "/zh/about/media-center/_w2v-q-ed59a1f2df4b.html"
+        },
+        {
+            "source": "/zh/about/media-center/",
+            "has": [
+                {
+                    "type": "query",
+                    "key": "by_company",
+                    "value": "all"
+                },
+                {
+                    "type": "query",
+                    "key": "by_year",
                     "value": "2019"
                 }
             ],
@@ -4679,6 +4726,22 @@
                 {
                     "type": "query",
                     "key": "by_year",
+                    "value": "2020"
+                }
+            ],
+            "destination": "/zh/about/media-center/page/2/_w2v-q-ed59a1f2df4b.html"
+        },
+        {
+            "source": "/zh/about/media-center/page/2/",
+            "has": [
+                {
+                    "type": "query",
+                    "key": "by_company",
+                    "value": "all"
+                },
+                {
+                    "type": "query",
+                    "key": "by_year",
                     "value": "2019"
                 }
             ],
@@ -5935,6 +5998,17 @@
                 {
                     "type": "query",
                     "key": "by_year",
+                    "value": "2019"
+                }
+            ],
+            "destination": "/en/investor-relations/financial-information/annual-reports/_w2v-q-cc1381050fb0.html"
+        },
+        {
+            "source": "/en/investor-relations/financial-information/annual-reports/",
+            "has": [
+                {
+                    "type": "query",
+                    "key": "by_year",
                     "value": "2018"
                 }
             ],
@@ -6060,6 +6134,28 @@
                 }
             ],
             "destination": "/en/investor-relations/financial-information/financial-reports/_w2v-q-a1e4bf8cf43f.html"
+        },
+        {
+            "source": "/en/investor-relations/financial-information/financial-reports/",
+            "has": [
+                {
+                    "type": "query",
+                    "key": "by_year",
+                    "value": "2022"
+                }
+            ],
+            "destination": "/en/investor-relations/financial-information/financial-reports/_w2v-q-8a849d732797.html"
+        },
+        {
+            "source": "/en/investor-relations/financial-information/financial-reports/",
+            "has": [
+                {
+                    "type": "query",
+                    "key": "by_year",
+                    "value": "2021"
+                }
+            ],
+            "destination": "/en/investor-relations/financial-information/financial-reports/_w2v-q-70545051772a.html"
         },
         {
             "source": "/en/investor-relations/financial-information/financial-reports/",
@@ -7192,6 +7288,22 @@
         {
             "source": "/zh/investor-relations/shareholder/shareholders-meeting/",
             "destination": "/zh/investor-relations/shareholder/shareholders-meeting/_w2v-base.html"
+        },
+        {
+            "source": "/wp-json/:path*",
+            "destination": "/api/wp2vercel-forward?w2v_path=/wp-json/:path*"
+        },
+        {
+            "source": "/wp/wp-admin/admin-ajax.php",
+            "destination": "/api/wp2vercel-forward?w2v_path=/wp/wp-admin/admin-ajax.php"
+        },
+        {
+            "source": "/wp/wp-admin/admin-post.php",
+            "destination": "/api/wp2vercel-forward?w2v_path=/wp/wp-admin/admin-post.php"
+        },
+        {
+            "source": "/wp/wp-comments-post.php",
+            "destination": "/api/wp2vercel-forward?w2v_path=/wp/wp-comments-post.php"
         }
     ]
 }
