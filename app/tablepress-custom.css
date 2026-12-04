@@ -1,0 +1,32 @@
+/*Corporate Sustainbility stakeholder's service table*/
+.stakeholder-table .column-4,
+.stakeholder-table th {
+	white-space: nowrap;
+}
+
+/*table textstyle: list style*/
+.tablepress-list ol,
+.tablepress-list ul {
+	padding-left: 1.25rem;
+}
+
+.tablepress-list ol {
+	list-style-type: decimal;
+}
+
+.tablepress-list ul {
+	list-style-type: disc;
+}
+
+/*csr social table style*/
+.tablepress-id-6 tbody td:last-child {
+	border-right: 0;
+}
+
+.tablepress-id-6 tbody td:first-child {
+	border-left: 0;
+}
+
+.tablepress-id-6 tbody td {
+	border: 1px solid #ddd;
+}
